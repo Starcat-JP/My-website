@@ -7,4 +7,5 @@ SNSIcon5.ini
 sougobanner1.ini
 sougobanner2.ini
 sougobanner3.ini
+sougobanner4.ini
 Text.txt
